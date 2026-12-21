@@ -1,0 +1,77 @@
+<resources>
+    <string name="app_name">Erase-to-Aim</string>
+    <string name="title_caps">ERASE-TO-AIM</string>
+    <string name="title_subtitle">BLUEPRINT PHYSICS PUZZLE</string>
+
+    <string name="action_play">PLAY</string>
+    <string name="action_levels">LEVELS (1–100)</string>
+    <string name="action_resume">RESUME</string>
+    <string name="action_retry">RETRY</string>
+    <string name="action_lobby">LOBBY</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_next_level">NEXT LEVEL</string>
+    <string name="action_replay">REPLAY</string>
+    <string name="action_cancel">CANCEL</string>
+    <string name="action_confirm_reset">RESET ALL</string>
+    <string name="action_close">Close</string>
+
+    <string name="hud_level_format">LVL %1$d/%2$d</string>
+    <string name="hud_ink_label">INK</string>
+    <string name="hud_stars_total_format">★ %1$d / %2$d</string>
+    <string name="hud_score_format">SCORE %1$d</string>
+    <string name="hud_continue_format">Continue • Level %1$d</string>
+    <string name="lobby_chapter_badge">CH %1$d • %2$s</string>
+    <string name="lobby_stars_format">★ %1$d / %2$d</string>
+
+    <string name="chapter_1_name">Blueprint Basics</string>
+    <string name="chapter_1_short">BASICS</string>
+    <string name="chapter_2_name">Metal Ricochet</string>
+    <string name="chapter_2_short">RICOCHET</string>
+    <string name="chapter_3_name">Chain Reaction</string>
+    <string name="chapter_3_short">CHAINS</string>
+    <string name="chapter_4_name">Precision Ink</string>
+    <string name="chapter_4_short">PRECISION</string>
+    <string name="chapter_5_name">Master Tactician</string>
+    <string name="chapter_5_short">MASTER</string>
+
+    <string name="milestone_novice">DRAFTSMAN</string>
+    <string name="milestone_builder">MECHANIC</string>
+    <string name="milestone_engineer">ENGINEER</string>
+    <string name="milestone_architect">ARCHITECT</string>
+    <string name="milestone_master">MASTER</string>
+
+    <string name="win_title">Blueprint Cleared!</string>
+    <string name="win_all_title">All 100 Blueprints Cleared</string>
+    <string name="win_ink_saved_format">%1$d%% ink saved</string>
+    <string name="fail_out_of_ink_title">Out of Ink</string>
+    <string name="fail_out_of_ink_subtitle">Carve a tighter path to reach every guard.</string>
+    <string name="fail_hazard_pit_title">Hazard Pit!</string>
+    <string name="fail_hazard_pit_subtitle">Keep boulders out of the red pit zone.</string>
+    <string name="pause_title">Paused</string>
+
+    <string name="level_select_title">Blueprints</string>
+    <string name="chapter_tab_format">CH %1$d</string>
+    <string name="level_range_format">Levels %1$d–%2$d</string>
+
+    <string name="reset_dialog_title">Reset Progress?</string>
+    <string name="reset_dialog_body">This will clear all unlocked levels and earned stars across all 100 blueprints.</string>
+
+    <string name="setting_music">Music</string>
+    <string name="setting_sfx">SFX</string>
+    <string name="bgm_status_on">BGM: ON</string>
+    <string name="bgm_status_off">BGM: OFF</string>
+    <string name="tutorial_drag_hint">Erase here</string>
+    <string name="poof_text">POOF!</string>
+    <string name="popup_shield_block">BLOCKED!</string>
+    <string name="popup_armor_crack">CRACK!</string>
+    <string name="popup_crush">CRUSH!</string>
+
+    <string name="cd_game_canvas">Erase-to-Aim physics puzzle board</string>
+    <string name="cd_reset_level">Retry current level</string>
+    <string name="cd_pause_game">Pause game</string>
+    <string name="cd_open_lobby">Return to lobby</string>
+    <string name="cd_toggle_music">Toggle background music</string>
+    <string name="cd_toggle_sfx">Toggle sound effects</string>
+    <string name="cd_reset_progress">Reset saved progress</string>
+    <string name="cd_locked_level">Locked level</string>
+</resources>

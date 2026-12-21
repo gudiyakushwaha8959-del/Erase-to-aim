@@ -1,0 +1,6 @@
+{
+  "name": "Erase-to-Aim",
+  "description": "A crisp drafting-paper 2D physics puzzle game where you erase slate-blue terrain to guide heavy boulders and cannon shots into red targets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
